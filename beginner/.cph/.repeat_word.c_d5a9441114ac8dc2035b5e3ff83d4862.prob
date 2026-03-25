@@ -1,0 +1,1 @@
+{"name":"Local: repeat_word","url":"d:\\Anh Tú\\PUOJ\\beginner\\repeat_word.c","tests":[{"id":1772747492180,"input":"b","output":"bbbbbbbbbb"},{"id":1772747922087,"input":"a","output":"aaaaaaaaaa"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Anh Tú\\PUOJ\\beginner\\repeat_word.c","group":"local","local":true}

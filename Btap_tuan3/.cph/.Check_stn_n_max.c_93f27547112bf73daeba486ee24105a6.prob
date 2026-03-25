@@ -1,0 +1,1 @@
+{"name":"Local: Check_stn_n_max","url":"d:\\Anh Tú\\PUOJ\\Btap_tuan3\\Check_stn_n_max.c","tests":[{"id":1773665440803,"input":"4.302564","output":"40"},{"id":1773665455057,"input":"5.132075","output":"94"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Anh Tú\\PUOJ\\Btap_tuan3\\Check_stn_n_max.c","group":"local","local":true}

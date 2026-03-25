@@ -1,0 +1,1 @@
+{"name":"Local: Check_snt","url":"d:\\Anh Tú\\PUOJ\\beginner\\Check_snt.c","tests":[{"id":1772746244482,"input":"5","output":"YES"},{"id":1772746245302,"input":"6","output":"2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Anh Tú\\PUOJ\\beginner\\Check_snt.c","group":"local","local":true}

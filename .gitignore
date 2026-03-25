@@ -1,0 +1,48 @@
+# --- Hệ điều hành (OS) ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- C / C++ ---
+*.exe
+*.out
+*.o
+*.obj
+*.gch
+.vscode/
+.vs/
+Debug/
+Release/
+ipch/
+*.sln
+*.vcxproj
+*.prob
+
+# --- Java ---
+*.class
+*.log
+*.jar
+*.war
+*.ear
+.project
+.classpath
+.settings/
+bin/
+build/
+.gradle/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# --- File nén & Khác ---
+*.zip
+*.7z
+*.rar
+node_modules/
+.cph/
